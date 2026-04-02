@@ -1,0 +1,65 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Kyle’s Eats",
+    "section": "",
+    "text": "Hi! I’m Kyle and this is a food journal where I document: - Recipes I try - Meals I make - Fails and things I’d change"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "A little more about me!\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "index.html#welcome",
+    "href": "index.html#welcome",
+    "title": "Kyle’s Eats",
+    "section": "",
+    "text": "Hi! I’m Kyle and this is a food journal where I document: - Recipes I try - Meals I make - Fails and things I’d change"
+  },
+  {
+    "objectID": "index.html#latest-entries",
+    "href": "index.html#latest-entries",
+    "title": "Kyle’s Eats",
+    "section": "📌 Latest Entries",
+    "text": "📌 Latest Entries\n\n\nChicken Ceasar Smashburger Tacos\nDate: 2026-01-20 \n\n\nPulled Pork Rice Bowl\nDate: 2026-03-28 \n\n\nPulled Pork Sandwiches\nDate: 2026-03-25"
+  },
+  {
+    "objectID": "index.html#categories",
+    "href": "index.html#categories",
+    "title": "Kyle’s Eats",
+    "section": "📚 Categories",
+    "text": "📚 Categories\n\n🍝 Pasta\n\n🌱 Vegetarian\n\n🍖 Meat dishes\n\n🍰 Desserts\n\n🧪 Experiments"
+  },
+  {
+    "objectID": "index.html#favorite-recipes",
+    "href": "index.html#favorite-recipes",
+    "title": "Kyle’s Eats",
+    "section": "⭐ Favorite Recipes",
+    "text": "⭐ Favorite Recipes\n\nZucchini Meatballs\nBlack Bean Burrito Bake"
+  },
+  {
+    "objectID": "index.html#about-this-site",
+    "href": "index.html#about-this-site",
+    "title": "Kyle’s Eats",
+    "section": "📝 About This Site",
+    "text": "📝 About This Site\nThis site is built with Quarto.\nI use it to track what I cook, what works, and what I’d change next time."
+  },
+  {
+    "objectID": "index.html#food-gallery-optional",
+    "href": "index.html#food-gallery-optional",
+    "title": "Kyle’s Eats",
+    "section": "📷 Food Gallery (optional)",
+    "text": "📷 Food Gallery (optional)"
+  },
+  {
+    "objectID": "index.html#recent-ish-meals",
+    "href": "index.html#recent-ish-meals",
+    "title": "Kyle’s Eats",
+    "section": "Recent (ish) Meals",
+    "text": "Recent (ish) Meals\n\n\nChicken Ceasar Smashburger Tacos\nDate: 2026-02-16 \n\n\nPulled Pork Rice Bowl\nDate: 2026-04-01 \n\n\nPulled Pork Sandwiches\nDate: 2026-03-23"
+  }
+]
