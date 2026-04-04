@@ -8,7 +8,9 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: foodgallery.qmd
+        text: Food Gallery
+
 
 format:
   html:

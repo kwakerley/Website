@@ -13,7 +13,11 @@ format:
 
 ## Welcome
 
-Hi! I'm Kyle and I'm a first year masters student at UofM. This is a food journal where I document: - Recipes I try - Meals I make - Fails and things I'd change
+Hi! I'm Kyle and I'm a first year masters student at UofM. This is a food journal where I document:
+
+-   Recipes I try
+-   Meals I make
+-   Fails and things I'd change
 
 ------------------------------------------------------------------------
 
@@ -23,7 +27,7 @@ Hi! I'm Kyle and I'm a first year masters student at UofM. This is a food journa
 ::: g-col-4
 ### Pulled Pork Rice Bowl
 
-**Date:** 2026-04-01 ![My caption](Foods/IMG_6163.jpg) After buying way too pulled pork at the store, pulled pork recipies have been a staple. 90% of my meal in the past month have been pulled pork related. This rice bowl was a nice mix up from the regular. The addition of some red onion was an excellent touch.
+**Date:** 2026-04-01 ![My caption](Foods/IMG_6163.jpg) After buying way too pulled pork at the store, pulled pork recipes have been a staple. 90% of my meal in the past month have been pulled pork related. This rice bowl was a nice mix up from the regular. The addition of some red onion was an excellent touch.
 :::
 
 ::: g-col-4
@@ -33,9 +37,9 @@ Hi! I'm Kyle and I'm a first year masters student at UofM. This is a food journa
 :::
 
 ::: g-col-4
-### Chicken Ceasar Smashburger Tacos
+### [Chicken Ceasar Smashburger Tacos](https://www.allrecipes.com/chicken-caesar-smashed-tacos-recipe-11770163)
 
-**Date:** 2026-02-16 ![My caption](Foods/IMG_5928.jpg) I love salads like this and this was a great twist. Made about 2 meals worth.
+**Date:** 2026-02-16 ![My caption](Foods/IMG_5928.jpg) I love salads like this and this was a great twist. Made about 2 meals worth. I modified the recipe linked above.
 :::
 ::::::
 
@@ -43,15 +47,25 @@ Hi! I'm Kyle and I'm a first year masters student at UofM. This is a food journa
 
 -   Zucchini Meatballs
 -   Black Bean Burrito Bake
--   
+-   Salads of Various Kinds
+-   Anything with cheese or mustard
+
+## Meal Fails
+
+Sometimes I don't have the best options for meals. Here's some of my favorites
+
+::::: grid
+::: g-col-6
+![My caption](Foods/IMG_2960.jpg) Sometimes a few cookies for dinner!
+:::
+
+::: g-col-6
+![My caption](Foods/IMG_5761.jpg) BLT (minus the L and T)
+:::
+:::::
 
 ------------------------------------------------------------------------
 
-## 📝 About This Site
+## About This Site
 
-This site is built with [Quarto](https://quarto.org).\
-I use it to track what I cook, what works, and what I’d change next time.
-
-------------------------------------------------------------------------
-
-## 📷 Food Gallery (optional)
+This site is built with [Quarto](https://quarto.org) and Github!
